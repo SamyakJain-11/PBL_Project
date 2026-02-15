@@ -1,0 +1,12 @@
+{
+    "python.defaultInterpreterPath": "/usr/local/bin/python3",
+    "python.analysis.extraPaths": [
+        "./backend"
+    ],
+    "python.analysis.autoSearchPaths": true,
+    "python.envFile": "",
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingImports": "none",
+        "reportMissingModuleSource": "none"
+    }
+}

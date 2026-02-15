@@ -1,0 +1,17 @@
+{
+    "pythonVersion": "3.13",
+    "pythonPlatform": "Darwin",
+    "pythonPath": "/usr/local/bin/python3",
+    "extraPaths": [
+        "backend"
+    ],
+    "executionEnvironments": [
+        {
+            "root": "backend",
+            "extraPaths": [
+                "backend"
+            ]
+        }
+    ],
+    "reportMissingModuleSource": "none"
+}

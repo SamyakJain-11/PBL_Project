@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchvision
+pillow
+numpy
+pytest
+requests
+scikit-learn
+transformers
+accelerate
